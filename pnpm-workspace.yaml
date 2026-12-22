@@ -1,4 +1,5 @@
-onlyBuiltDependencies:
-  - '@parcel/watcher'
-  - esbuild
-  - unrs-resolver
+allowBuilds:
+  esbuild: true
+permissions:
+  '@nuxtjs/sitemap':
+    skills: true
